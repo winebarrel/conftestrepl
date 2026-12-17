@@ -9,7 +9,7 @@ require (
 	github.com/alecthomas/kong v1.17.0
 	github.com/charmbracelet/x/ansi v0.12.0
 	github.com/open-policy-agent/conftest v0.71.1
-	github.com/open-policy-agent/opa v1.23.1
+	github.com/open-policy-agent/opa v1.23.2
 )
 
 require (
